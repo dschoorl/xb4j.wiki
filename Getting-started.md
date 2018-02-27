@@ -1,5 +1,3 @@
-# Getting started
-
 ## Add xb4j to your project
 Xb4j is a small, single jar library that you must add to your project to start creating your xb4j binding model. Use the latest
 version as your compile time dependency:
