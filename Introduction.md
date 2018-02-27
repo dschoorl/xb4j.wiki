@@ -1,4 +1,3 @@
-# Introduction
 Xb4j, short for 'Xml Bindings for Java' is a library that supports making Java
 objects out of xml and visa versa, where Java objects describe a domain model
 and are the counter part of the domain entities described in xml. This
