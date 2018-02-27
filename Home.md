@@ -1,18 +1,16 @@
 # Introduction
 Xb4j, short for 'Xml Bindings for Java' is a library that supports making Java
 objects out of xml and visa versa, where Java objects describe a domain model
-and are the counter part of the domain entities described in xml. This
-documentation describes the few simple concepts behind xb4j, a user guide and a
-guide to extend the framework to suite your specific needs.
+and are the counter part of the domain entities described in xml.
 
 ## Core concepts
-Xb4j treats Java and Xml as equals. It does not assume one being derived from
-the other. Therefore, xb4j generates no Java classes from an xml schema and it
+Xb4j treats Java and Xml as equals and as independent. It does not assume one being derived 
+from the other. Therefore, xb4j generates no Java classes from an xml schema and it
 generates no xml schema from Java classes. Xb4j requires that both are provided.
 
 With xb4j, the Java developer writes a binding model in Java code, which describe
-how classes bind to the xml instances. These bindings can be used for both reading
-and writing xml. By writing multiple binding models, the developer can bind
+how classes and class fields bind to the xml instances. These bindings can be used for both 
+reading and writing xml. By writing multiple binding models, the developer can bind
 Java classes to multiple xml schemas or multiple Java classes to the same xml
 schema. This is the central problem that xb4j tries to solve.
 
