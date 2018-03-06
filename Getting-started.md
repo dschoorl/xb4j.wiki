@@ -54,13 +54,16 @@ And given the xml schema below:
         <xs:element name="Name" type="xs:string" />
         <xs:element name="Student" type="xs:string" />
         <xs:element name="Results" minOccurs="0">
-          <xs:element name="ExamResult" type="xs:positiveInteger" minOccurs="0" maxOccurs="unbounded" />
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ExamResult" type="xs:positiveInteger" minOccurs="0" maxOccurs="unbounded" />
+            </xs:sequence>
+          </xs:complexType>
         </xs:element>
       </xs:sequence>
     </xs:complexType>
   </xs:element>
-</xs:schema>
-```
+</xs:schema>```
 
 A BindingModel that maps the xml from this schema definition to a Grades instance could be done as follows:
 
@@ -146,7 +149,7 @@ model is not enough. We do this on the next line:
 registerRoot(rootElement);
 ```
 
-We can now use the binding model to unmarshall xml that contains the `Subject` xml tree or to marshall a Grades instance. This will be done in the next session.
+We can now use the binding model to unmarshall xml that contains the `Subject` xml tree or to marshall a Grades instance. This will be done in the next paragraphs.
 
 # Unmarshall xml to java
 
