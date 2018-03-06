@@ -63,7 +63,8 @@ And given the xml schema below:
       </xs:sequence>
     </xs:complexType>
   </xs:element>
-</xs:schema>```
+</xs:schema>
+```
 
 A BindingModel that maps the xml from this schema definition to a Grades instance could be done as follows:
 
