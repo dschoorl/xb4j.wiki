@@ -154,8 +154,26 @@ We can now use the binding model to unmarshall xml that contains the `Subject` x
 
 # Unmarshall xml to java
 
-TODO: describe
+Given the `GradesBindingModel` above, the following code snippet uses it to unmarshall the character stream from an `java.io.Reader`, assuming it contains a valid 'Subject' xml document.
+```java
+public static Grades unmarshallGrades(Reader reader) {
+    GradesBindingModel gradesModel = new GradesBindingModel();
+    XmlStreamer streamer = gradesModel.getXmlStreamer(Grades.class, null);
+    XMLStreamReader staxReader = XmlStreamFactory.makeReader(reader);
+    return (Grades) streamer.toJava(staxReader);
+}
+``` 
+TODO: discuss code line by line below:
 
 # Marshall java to xml
 
-TODO: describe
+```java
+public static void marshallGrades(Writer writer, Grades gradesInstance) {
+    GradesBindingModel gradesModel = new GradesBindingModel();
+    XmlStreamer streamer = gradesModel.getXmlStreamer(Grades.class, null);
+    XMLStreamWriter staxWriter = XmlStreamFactory.makeWriter(writer);
+    streamer.toXml(staxWriter, gradesInstance);
+}
+```
+
+TODO: discuss code line by line below:
